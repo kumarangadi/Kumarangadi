@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kumar Angadi</h1>
-<h3 align="center">AI & ML Engineer| Java & Spring Boot Developer | Gen AI Enthusiast</h3>
+<h3 align="center">Developer</h3>
 <img allign="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" , </img>
 
 
